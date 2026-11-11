@@ -30,3 +30,9 @@ copies or substantial portions of the Software.
 
 Izskaidrojums, kas tieši ir "License" un ko ar to panāk, un dara.
 
+## Ievade un datu tipi
+
+a = "5" str
+b = 5 int
+c = 5.5 float
+55 print(a + a)
